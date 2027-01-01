@@ -28,6 +28,7 @@
     "@rollup/plugin-commonjs": "^29.0",
     "@rollup/plugin-node-resolve": "^16.0",
     "@rollup/plugin-terser": "^1.0",
+    "fs-extra": "^11.4.1",
     "rollup": "^4.21.0",
     "rollup-plugin-copy": "^3.5.0",
     "screeps-api": "^2.0.1",
